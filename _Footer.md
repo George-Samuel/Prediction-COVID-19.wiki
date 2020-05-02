@@ -1,0 +1,1 @@
+Wiki first page OK!
